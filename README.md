@@ -221,9 +221,9 @@ I would also add API tests and store inspection history so results can be tracke
 
 ## AI Tool Usage
 
-I used ChatGPT as a coding assistant during the challenge.
+I used ChatGPT and Claude Code as a coding assistant during the challenge.
 
-It was used to discuss the project structure, review code ideas, and help with documentation. I reviewed the implementation and made sure I understood the logic and decisions used in the project.
+It helped me with the project structure, code generation, debugging, and documentation. I reviewed and tested the implementation and made sure I understood the logic and decisions used in the project.
 
 ## Time Log
 
