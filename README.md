@@ -234,6 +234,6 @@ It was used to discuss the project structure, review code ideas, and help with d
 - LEAD_NOTES.md: 20 minutes
 - README and final review: 15 minutes
 
-**Total time: approximately 3 hours**
+**Total time: approximately 2 hours**
 
 The time log should be updated with the actual final time before submission if there is any difference.
